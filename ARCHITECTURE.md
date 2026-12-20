@@ -60,7 +60,10 @@ have separate tokens, allowing either one to be rotated or removed safely.
 
 ## Implemented preview boundary
 
-The `0.1.0` preview implements the first read-only vertical slice:
+The initial `0.1.0` preview established the read-only vertical slice below.
+The current `0.5.0` preview additionally implements independent Gateway push,
+Auto transport selection and opt-in vendor diagnostics described above.
+Vehicle actions remain planned, not a capability of this read-only preview.
 
 ```text
 Relay POST + Bearer token
